@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/brand/beatmate-logo-background.png" alt="BeatMate logo" width="420">
+  <img src="assets/brand/beatmate-logo-banner.png" alt="BeatMate logo" width="100%">
 </p>
 
 # BeatMate Portfolio
