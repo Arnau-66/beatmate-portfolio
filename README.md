@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/brand/beatmate-logo.png" alt="BeatMate logo" width="320">
+</p>
+
 # BeatMate Portfolio
 
 BeatMate is a festival timetable planning app designed to help users discover festivals, create personal schedules, and follow live performances during multi-day events.
