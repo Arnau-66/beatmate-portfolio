@@ -74,18 +74,61 @@ This public repository exists to:
 
 ## Screenshots
 
-Screenshots will be added in `assets/screenshots`.
+### Login
 
-Planned screenshots:
+![BeatMate login screen](assets/screenshots/login.png)
 
-- Login page
-- User home
-- User timetable dashboard
-- User festival calendar
-- Admin dashboard
-- Admin calendar
-- Admin import workflow
-- Admin map and live festival monitor
+### User Home
+
+Festival discovery, live events, search filters, and the selected festival viewer.
+
+![BeatMate user home](assets/screenshots/user-home.png)
+
+### User Timetables
+
+Saved timetables, editable plans, and a timeline viewer for selected festival sets.
+
+![BeatMate user timetables](assets/screenshots/user-timetables.png)
+
+### Live Timetable Tracking
+
+Live set detection, current progress, upcoming sets, and overlap warnings.
+
+![BeatMate live timetable viewer](assets/screenshots/user-live-timetable-viewer.png)
+
+### User Calendar
+
+Personal festival calendar with user statistics and selected festival details.
+
+![BeatMate user calendar](assets/screenshots/user-calendar.png)
+
+### Admin Dashboard
+
+Festival CRUD, global statistics, usage activity, and map-based festival monitoring.
+
+![BeatMate admin dashboard](assets/screenshots/admin-dashboard.png)
+
+### Admin Calendar And Map
+
+Admin calendar view with festival status, map markers, and selected festival details.
+
+![BeatMate admin calendar and map](assets/screenshots/admin-calendar-map-live.png)
+
+### Admin Import Flow
+
+JSON upload, imported data review, editable festival fields, and import confirmation.
+
+![BeatMate admin import upload](assets/screenshots/admin-import-flow-1.png)
+
+![BeatMate admin import review](assets/screenshots/admin-import-flow-2.png)
+
+![BeatMate admin import success](assets/screenshots/admin-import-flow-3.png)
+
+### Admin Live Monitor
+
+Currently active festivals and global statistics for the admin area.
+
+![BeatMate admin live festival stats](assets/screenshots/admin-live-festival-stats.png)
 
 ## Documentation
 
